@@ -64,7 +64,7 @@ const BRAND = {
   motto: "Solving tomorrow's problems today",
   whatsappNumber: '+234 816 219 2445',
   whatsappRaw: '2348162192445',
-  email: 'Support@gmail.com',
+  email: 'Support@technacyai.com',
   location: '7 James Robertson, Surulere, Lagos, Nigeria',
   iconSrc: '/logo/technacy-ai-icon.png',
   fullLogoSrc: '/logo/technacy-ai-logo-black.png',
@@ -3351,9 +3351,9 @@ export default function App() {
             <div>
               <h4 className="text-xs font-extrabold uppercase tracking-[0.2em] text-white mb-4">Legal</h4>
               <ul className="space-y-2.5 text-sm text-[#8A8A8A]">
-                <li><button type="button" onClick={() => navigateTo('privacy')} className="hover:text-[#D4AF37]">Privacy</button></li>
-                <li><button type="button" onClick={() => navigateTo('terms')} className="hover:text-[#D4AF37]">Terms</button></li>
-                <li><button type="button" onClick={() => navigateTo('data-deletion')} className="hover:text-[#D4AF37]">Data Deletion</button></li>
+                <li><a href="/privacy" className="hover:text-[#D4AF37]">Privacy</a></li>               
+                <li><a href="/terms" className="hover:text-[#D4AF37]">Terms</a></li>
+               <li><a href="/data-deletion" className="hover:text-[#D4AF37]">Data Deletion</a></li>
               </ul>
             </div>
 
@@ -3389,9 +3389,9 @@ export default function App() {
             <p>© 2026 Technacy AI. All rights reserved.</p>
             <p className="font-bold text-[#D4AF37]">{BRAND.motto}</p>
             <div className="flex items-center gap-5">
-              <button type="button" onClick={() => navigateTo('privacy')} className="hover:text-white">Privacy</button>
-              <button type="button" onClick={() => navigateTo('terms')} className="hover:text-white">Terms</button>
-              <button type="button" onClick={() => navigateTo('data-deletion')} className="hover:text-white">Data Deletion</button>
+             <a href="/privacy" className="hover:text-white">Privacy</a>
+              <a href="/terms" className="hover:text-white">Terms</a>
+              <a href="/data-deletion" className="hover:text-white">Data Deletion</a>
             </div>
           </div>
         </div>
